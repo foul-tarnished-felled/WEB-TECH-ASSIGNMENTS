@@ -1,2 +1,77 @@
-# WEB-TECH-ASSIGNMENTS
-all assignments for web tech lab l4+l5 as well as web tech theory slot d2
+# Web Technologies Assignments — 24BCE7642
+
+- **Registration Number:** `24BCE7642`
+- **Theory Slot:** `D2`
+- **Lab Slot:** `L4+L5`
+- **University:** VIT-AP University (Winter 2025–26)
+
+---
+
+## Folder Structure
+
+```text
+WEB-TECH-ASSIGNMENTS-24BCE7642/
+├── index.html                          # Navigation portal for all assignments
+├── theory/                             # Theory Slot: D2
+│   ├── exercise-01/
+│   │   ├── First.html                  # First basic webpage
+│   │   ├── Second.html                 # HTML headings (H1–H6)
+│   │   └── Third.html                  # Vision, Mission & HTML lists
+│   └── exercise-02/
+│       ├── table.html                  # Complex rowspan & colspan table
+│       ├── registration-form.html      # Responsive registration form (HTML + FontAwesome)
+│       ├── fontawesome-icons.html      # FontAwesome v4 icon sizes
+│       └── signup-form.html            # Two-section Sign Up form
+└── lab/                                # Lab Slot: L4+L5
+    ├── lab-01/
+    │   ├── index.html                  # Lab Q1: Basic webpage layout
+    │   └── form.html                   # Lab Q2: Student information form
+    └── lab-02/
+        ├── login/
+        │   ├── index.html              # Lab 2 Q1: Login form (Google Fonts + FontAwesome)
+        │   └── styles.css
+        └── create-account/
+            ├── index.html              # Lab 2 Q2: Create Account form
+            └── styles.css
+```
+
+---
+
+## Theory Assignments (Slot D2)
+
+### Exercise 01 — Introduction
+1. [First.html](theory/exercise-01/First.html) — Basic HTML document structure
+2. [Second.html](theory/exercise-01/Second.html) — HTML headings (`<h1>` to `<h6>`)
+3. [Third.html](theory/exercise-01/Third.html) — Paragraphs and unordered lists (`<ul>`, `<li>`)
+
+### Exercise 02 — HTML Tags
+1. [table.html](theory/exercise-02/table.html) — Table using `rowspan` and `colspan`
+2. [registration-form.html](theory/exercise-02/registration-form.html) — Registration form with FontAwesome icons
+3. [fontawesome-icons.html](theory/exercise-02/fontawesome-icons.html) — FontAwesome v4 icon scaling (`fa-lg` to `fa-5x`)
+4. [signup-form.html](theory/exercise-02/signup-form.html) — Sign Up form with `<fieldset>` and `<legend>`
+
+---
+
+## Lab Assignments (Slot L4+L5)
+
+### Lab 01 — Basic HTML
+1. [index.html](lab/lab-01/index.html) — Basic Webpage Layout (heading, bio, image, ordered & unordered lists, `<hr>`, external link)
+2. [form.html](lab/lab-01/form.html) — Student Information Form (`<fieldset>`, `<legend>`, text, email, number, radio, dropdown, submit/reset)
+
+### Lab 02 — HTML & External CSS
+1. [Login Form](lab/lab-02/login/index.html) ([styles.css](lab/lab-02/login/styles.css)) — Gradient login card using Google Fonts (`Poppins`) and FontAwesome icons
+2. [Create Account Form](lab/lab-02/create-account/index.html) ([styles.css](lab/lab-02/create-account/styles.css)) — Centered two-column registration form with range slider and external CSS
+
+---
+
+## How to Check / Run This Repository
+
+1. **View Code Directly on GitHub:** Click any of the file links above to inspect the HTML and CSS source code.
+2. **Run Locally:**
+   ```bash
+   git clone https://github.com/foul-tarnished-felled/WEB-TECH-ASSIGNMENTS-24BCE7642.git
+   ```
+   Open `index.html` in any web browser to navigate through all Theory and Lab assignments.
+3. **Live Preview via GitHub Pages (Optional):**
+   In the repository **Settings → Pages**, select **Deploy from a branch** (`main` / `/ (root)`). GitHub will publish `index.html` at:
+   `https://foul-tarnished-felled.github.io/WEB-TECH-ASSIGNMENTS-24BCE7642/`

@@ -1,0 +1,158 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #547686;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 25px;
+}
+
+.container {
+    width: 100%;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+.signup-form {
+    background-color: #ffffff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+}
+
+.form-header {
+    background-color: #eff0f1;
+    padding: 18px 25px;
+    text-align: center;
+    border-bottom: 1px solid #dcdcdc;
+}
+
+.form-header h1 {
+    font-size: 26px;
+    font-weight: 500;
+    color: #555555;
+}
+
+.form-body {
+    padding: 22px 30px;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row .form-group {
+    flex: 1;
+}
+
+.form-group {
+    margin-bottom: 16px;
+}
+
+.form-group > label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1bba93;
+    margin-bottom: 6px;
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="password"],
+.form-group input[type="number"],
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 8px 10px;
+    border: 1px solid #d6d6d6;
+    border-radius: 4px;
+    font-size: 14px;
+    color: #333333;
+    background-color: #ffffff;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: #1bba93;
+}
+
+.inline-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding-top: 5px;
+}
+
+.option-label {
+    font-size: 14px;
+    font-weight: 400;
+    color: #555555;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    cursor: pointer;
+}
+
+.range-wrapper {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-top: 4px;
+}
+
+.range-wrapper input[type="range"] {
+    flex: 1;
+    accent-color: #1bba93;
+}
+
+.range-badge {
+    background-color: #1bba93;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 4px;
+    min-width: 42px;
+    text-align: center;
+}
+
+.form-footer {
+    background-color: #eff0f1;
+    padding: 14px 30px;
+    text-align: right;
+    border-top: 1px solid #dcdcdc;
+}
+
+.create-btn {
+    background-color: #1bba93;
+    color: #ffffff;
+    border: none;
+    border-radius: 4px;
+    padding: 9px 24px;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease;
+}
+
+.create-btn:hover {
+    background-color: #169c7b;
+}
+
+@media (max-width: 550px) {
+    .row {
+        flex-direction: column;
+        gap: 0;
+    }
+}
