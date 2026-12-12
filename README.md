@@ -66,14 +66,35 @@ WEB-TECH-ASSIGNMENTS-24BCE7642/
 
 ## Output Screenshots
 
-### Lab 01 — `index.html`
-![Lab 01 Basic Webpage Layout](screenshots/lab-01-index.png)
+### Theory — Exercise 01
+- **First.html**
+  ![Theory Exercise 01 First.html](screenshots/theory-ex01-first.png)
+- **Second.html**
+  ![Theory Exercise 01 Second.html](screenshots/theory-ex01-second.png)
+- **Third.html**
+  ![Theory Exercise 01 Third.html](screenshots/theory-ex01-third.png)
 
-### Lab 01 — `form.html`
-![Lab 01 Student Information Form](screenshots/lab-01-form.png)
+### Theory — Exercise 02
+- **table.html**
+  ![Theory Exercise 02 Table](screenshots/theory-ex02-table.png)
+- **registration-form.html**
+  ![Theory Exercise 02 Registration Form](screenshots/theory-ex02-registration-form.png)
+- **fontawesome-icons.html**
+  ![Theory Exercise 02 FontAwesome Icons](screenshots/theory-ex02-fontawesome-icons.png)
+- **signup-form.html**
+  ![Theory Exercise 02 Sign Up Form](screenshots/theory-ex02-signup-form.png)
 
-### Lab 02 — `create-account/index.html`
-![Lab 02 Create Account Form](screenshots/lab-02-create-account.png)
+### Lab 01
+- **index.html**
+  ![Lab 01 Basic Webpage Layout](screenshots/lab-01-index.png)
+- **form.html**
+  ![Lab 01 Student Information Form](screenshots/lab-01-form.png)
+
+### Lab 02
+- **login/index.html**
+  ![Lab 02 Login Form](screenshots/lab-02-login.png)
+- **create-account/index.html**
+  ![Lab 02 Create Account Form](screenshots/lab-02-create-account.png)
 
 ---
 
