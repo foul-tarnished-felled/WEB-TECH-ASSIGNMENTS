@@ -33,6 +33,13 @@ WEB-TECH-ASSIGNMENTS-24BCE7642/
         └── create-account/
             ├── index.html              # Lab 2 Q2: Create Account form
             └── styles.css
+└── screenshots/                        # Output screenshots organized by Theory & Lab
+    ├── theory/
+    │   ├── exercise-01/
+    │   └── exercise-02/
+    └── lab/
+        ├── lab-01/
+        └── lab-02/
 ```
 
 ---
@@ -68,33 +75,33 @@ WEB-TECH-ASSIGNMENTS-24BCE7642/
 
 ### Theory — Exercise 01
 - **First.html**
-  ![Theory Exercise 01 First.html](screenshots/theory-ex01-first.png)
+  ![Theory Exercise 01 First.html](screenshots/theory/exercise-01/First.png)
 - **Second.html**
-  ![Theory Exercise 01 Second.html](screenshots/theory-ex01-second.png)
+  ![Theory Exercise 01 Second.html](screenshots/theory/exercise-01/Second.png)
 - **Third.html**
-  ![Theory Exercise 01 Third.html](screenshots/theory-ex01-third.png)
+  ![Theory Exercise 01 Third.html](screenshots/theory/exercise-01/Third.png)
 
 ### Theory — Exercise 02
 - **table.html**
-  ![Theory Exercise 02 Table](screenshots/theory-ex02-table.png)
+  ![Theory Exercise 02 Table](screenshots/theory/exercise-02/table.png)
 - **registration-form.html**
-  ![Theory Exercise 02 Registration Form](screenshots/theory-ex02-registration-form.png)
+  ![Theory Exercise 02 Registration Form](screenshots/theory/exercise-02/registration-form.png)
 - **fontawesome-icons.html**
-  ![Theory Exercise 02 FontAwesome Icons](screenshots/theory-ex02-fontawesome-icons.png)
+  ![Theory Exercise 02 FontAwesome Icons](screenshots/theory/exercise-02/fontawesome-icons.png)
 - **signup-form.html**
-  ![Theory Exercise 02 Sign Up Form](screenshots/theory-ex02-signup-form.png)
+  ![Theory Exercise 02 Sign Up Form](screenshots/theory/exercise-02/signup-form.png)
 
 ### Lab 01
 - **index.html**
-  ![Lab 01 Basic Webpage Layout](screenshots/lab-01-index.png)
+  ![Lab 01 Basic Webpage Layout](screenshots/lab/lab-01/index.png)
 - **form.html**
-  ![Lab 01 Student Information Form](screenshots/lab-01-form.png)
+  ![Lab 01 Student Information Form](screenshots/lab/lab-01/form.png)
 
 ### Lab 02
 - **login/index.html**
-  ![Lab 02 Login Form](screenshots/lab-02-login.png)
+  ![Lab 02 Login Form](screenshots/lab/lab-02/login.png)
 - **create-account/index.html**
-  ![Lab 02 Create Account Form](screenshots/lab-02-create-account.png)
+  ![Lab 02 Create Account Form](screenshots/lab/lab-02/create-account.png)
 
 ---
 
