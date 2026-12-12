@@ -64,6 +64,19 @@ WEB-TECH-ASSIGNMENTS-24BCE7642/
 
 ---
 
+## Output Screenshots
+
+### Lab 01 — `index.html`
+![Lab 01 Basic Webpage Layout](screenshots/lab-01-index.png)
+
+### Lab 01 — `form.html`
+![Lab 01 Student Information Form](screenshots/lab-01-form.png)
+
+### Lab 02 — `create-account/index.html`
+![Lab 02 Create Account Form](screenshots/lab-02-create-account.png)
+
+---
+
 ## How to Check / Run This Repository
 
 1. **View Code Directly on GitHub:** Click any of the file links above to inspect the HTML and CSS source code.
