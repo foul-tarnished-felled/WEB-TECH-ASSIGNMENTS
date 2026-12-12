@@ -2,7 +2,7 @@
 
 - **Registration Number:** `24BCE7642`
 - **Theory Slot:** `D2`
-- **Lab Slot:** `L4+L5`
+- **Lab Slot:** `L27+L28`
 - **University:** VIT-AP University (Winter 2025–26)
 
 ---
@@ -22,7 +22,7 @@ WEB-TECH-ASSIGNMENTS-24BCE7642/
 │       ├── registration-form.html      # Responsive registration form (HTML + FontAwesome)
 │       ├── fontawesome-icons.html      # FontAwesome v4 icon sizes
 │       └── signup-form.html            # Two-section Sign Up form
-└── lab/                                # Lab Slot: L4+L5
+└── lab/                                # Lab Slot: L27+L28
     ├── lab-01/
     │   ├── index.html                  # Lab Q1: Basic webpage layout
     │   └── form.html                   # Lab Q2: Student information form
@@ -59,7 +59,7 @@ WEB-TECH-ASSIGNMENTS-24BCE7642/
 
 ---
 
-## Lab Assignments (Slot L4+L5)
+## Lab Assignments (Slot L27+L28)
 
 ### Lab 01 — Basic HTML
 1. [index.html](lab/lab-01/index.html) — Basic Webpage Layout (heading, bio, image, ordered & unordered lists, `<hr>`, external link)
