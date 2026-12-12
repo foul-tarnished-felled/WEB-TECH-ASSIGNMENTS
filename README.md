@@ -3,7 +3,7 @@
 - **Registration Number:** `24BCE7642`
 - **Theory Slot:** `D2`
 - **Lab Slot:** `L27+L28`
-- **University:** VIT-AP University (Winter 2025–26)
+- **University:** VIT-AP University (Winter Sem 2026–27)
 
 ---
 
